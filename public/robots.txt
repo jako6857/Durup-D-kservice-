@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jako6857.github.io/Durup-D-kservice-/sitemap.xml
